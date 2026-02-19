@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donor Pre-Screening</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR (same as your dashboard) -->
+    <aside class="sidebar">
+        <div>
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-droplet"></i>
+                </div>
+                <div>
+                    <h2>Blood Splatter</h2>
+                    <p>Health Tech System</p>
+                </div>
+            </div>
+
+             <nav class="nav-links">
+                <a href="index.html" class="nav-item">Dashboard</a>
+<a href="donor.html" class="nav-item">Donor Registration</a>
+<a href="emergency.html" class="nav-item">Emergency Search</a>
+<a href="analysis.html" class="nav-item">Blood Analysis</a>
+<a href="reports.html" class="nav-item">Reports</a>
+<a href="checklist.html" class="nav-item">Checklist</a>
+
+            </nav>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <div class="header">
+            <h1>Pre-screening tool for donor eligibility.</h1>
+        </div>
+
+        <div class="checklist-layout">
+
+            <!-- LEFT PANEL -->
+            <div class="checklist-card">
+
+                <h2 class="section-title">
+                    <i class="fa-solid fa-microscope"></i>
+                    Donor Questionnaire
+                </h2>
+
+                <label class="check-item">
+                    <input type="checkbox">
+                    <div>
+                        <strong>Weight above 50kg (110lbs)</strong>
+                        <p>Donor must meet minimum weight requirement.</p>
+                    </div>
+                </label>
+
+                <label class="check-item">
+                    <input type="checkbox">
+                    <div>
+                        <strong>Hemoglobin Levels Normal</strong>
+                        <p>Minimum 12.5 g/dL for females, 13.0 g/dL for males.</p>
+                    </div>
+                </label>
+
+                <hr class="divider">
+
+                <p class="warning-title">Check if ANY of the following apply:</p>
+
+                <label class="check-item">
+                    <input type="checkbox">
+                    <div>Traveled to malaria-risk country in last 3 months</div>
+                </label>
+
+                <label class="check-item">
+                    <input type="checkbox">
+                    <div>Currently taking antibiotics or blood thinners</div>
+                </label>
+
+                <label class="check-item">
+                    <input type="checkbox">
+                    <div>Tattoo or piercing in last 3 months</div>
+                </label>
+
+                <button class="btn-primary analyze-btn">
+                    Analyze Eligibility
+                </button>
+
+            </div>
+
+            <!-- RIGHT PANEL -->
+            <div class="analysis-preview">
+
+                <div class="placeholder">
+                    <i class="fa-solid fa-microscope"></i>
+                    <p>Complete the questionnaire to view analysis</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- IMPORTANT NOTE -->
+        <div class="important-note">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <div>
+                <strong>Important Note</strong>
+                <p>This analysis is preliminary. Final eligibility is determined by the medical officer.</p>
+            </div>
+        </div>
+
+    </main>
+</div>
+
+<script src="checklist.js"></script>
+</body>
+</html>

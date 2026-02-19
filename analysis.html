@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blood Splatter - Blood Analysis</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div>
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-droplet"></i>
+                </div>
+                <div>
+                    <h2>Blood Splatter</h2>
+                    <p>Health Tech System</p>
+                </div>
+            </div>
+
+            <nav class="nav-links">
+                <a href="index.html" class="nav-item">Dashboard</a>
+<a href="donor.html" class="nav-item">Donor Registration</a>
+<a href="emergency.html" class="nav-item">Emergency Search</a>
+<a href="analysis.html" class="nav-item">Blood Analysis</a>
+<a href="reports.html" class="nav-item">Reports</a>
+<a href="checklist.html" class="nav-item">Checklist</a>
+
+            </nav>
+        </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+        <div class="header">
+            <h1>Blood <span>Analysis</span></h1>
+            <p>Smart donor health eligibility scanner</p>
+        </div>
+
+        <div class="form-layout">
+
+            <!-- ANALYSIS FORM -->
+            <div class="card">
+                <form id="analysisForm">
+
+                    <label>Age</label>
+                    <input type="number" id="analysisAge" required>
+
+                    <label>Weight (kg)</label>
+                    <input type="number" id="analysisWeight" required>
+
+                    <label>Blood Pressure (Systolic/Diastolic)</label>
+                    <input type="text" id="analysisBP" placeholder="120/80" required>
+
+                    <label>Hemoglobin Level (g/dL)</label>
+                    <input type="number" step="0.1" id="analysisHb" required>
+
+                    <label>Last Donation Date</label>
+                    <input type="date" id="analysisLastDonation">
+
+                    <button type="submit" class="btn-primary">
+                        <i class="fa-solid fa-stethoscope"></i> Run Analysis
+                    </button>
+
+                </form>
+            </div>
+
+            <!-- RESULT CARD -->
+            <div class="card" id="analysisResult">
+                <h3>Analysis Result</h3>
+                <div id="resultContent" style="margin-top:15px;">
+                    <p style="color:#aaa;">No analysis performed yet.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+</div>
+
+<script src="analysis.js"></script>
+</body>
+</html>

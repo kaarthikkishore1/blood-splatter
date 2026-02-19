@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blood Splatter - Emergency Search</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div>
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-droplet"></i>
+                </div>
+                <div>
+                    <h2>Blood Splatter</h2>
+                    <p>Health Tech System</p>
+                </div>
+            </div>
+
+            <nav class="nav-links">
+                <a href="index.html" class="nav-item">Dashboard</a>
+<a href="donor.html" class="nav-item">Donor Registration</a>
+<a href="emergency.html" class="nav-item">Emergency Search</a>
+<a href="analysis.html" class="nav-item">Blood Analysis</a>
+<a href="reports.html" class="nav-item">Reports</a>
+<a href="checklist.html" class="nav-item">Checklist</a>
+
+            </nav>
+        </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+        <div class="header">
+            <h1>Emergency <span>Search</span></h1>
+            <p>Find nearest available donors instantly</p>
+        </div>
+
+        <div class="card">
+
+            <div class="row" style="margin-bottom:20px; align-items:flex-end;">
+                <div>
+                    <label>Blood Group</label>
+                    <select id="searchBlood">
+                        <option value="">All</option>
+                        <option>A+</option>
+                        <option>A-</option>
+                        <option>B+</option>
+                        <option>B-</option>
+                        <option>AB+</option>
+                        <option>AB-</option>
+                        <option>O+</option>
+                        <option>O-</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>City</label>
+                    <input type="text" id="searchCity" placeholder="Enter city">
+                </div>
+
+                <button id="searchBtn" class="btn-primary" style="width:auto;">
+                    <i class="fa-solid fa-search"></i>
+                </button>
+
+                <button id="findMeBtn" class="gps-btn">
+                    <i class="fa-solid fa-location-crosshairs"></i>
+                </button>
+            </div>
+
+            <div id="results"></div>
+
+        </div>
+
+    </main>
+</div>
+
+<script src="emergency.js"></script>
+</body>
+</html>

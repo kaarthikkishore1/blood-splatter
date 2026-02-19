@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blood Splatter - Donor Registration</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div>
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-droplet"></i>
+                </div>
+                <div>
+                    <h2>Blood Splatter</h2>
+                    <p>Health Tech System</p>
+                </div>
+            </div>
+
+            <nav class="nav-links">
+                <a href="index.html" class="nav-item">Dashboard</a>
+<a href="donor.html" class="nav-item">Donor Registration</a>
+<a href="emergency.html" class="nav-item">Emergency Search</a>
+<a href="analysis.html" class="nav-item">Blood Analysis</a>
+<a href="reports.html" class="nav-item">Reports</a>
+<a href="checklist.html" class="nav-item">Checklist</a>
+
+            </nav>
+        </div>
+
+        <div class="sidebar-footer">
+            <p>Powered by</p>
+            <span>Blood Splatter v1.0</span>
+        </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+        <div class="header">
+            <h1>Donor <span>Registration</span></h1>
+            <p>Register new blood donors into the system</p>
+        </div>
+
+        <div class="form-layout">
+
+            <!-- FORM -->
+            <div class="card form-card">
+                <form id="donorForm">
+
+                    <label>Full Name</label>
+                    <input type="text" id="name" placeholder="John Doe" required>
+
+                    <label>Phone Number</label>
+                    <input type="text" id="phone" placeholder="1234567890" required>
+
+                    <label>Age</label>
+                    <input type="number" id="age" value="25" required>
+
+                    <label>Blood Group</label>
+                    <select id="bloodGroup">
+                        <option>A+</option>
+                        <option>A-</option>
+                        <option>B+</option>
+                        <option>B-</option>
+                        <option>AB+</option>
+                        <option>AB-</option>
+                        <option>O+</option>
+                        <option>O-</option>
+                    </select>
+
+                    <div class="row">
+                        <div>
+                            <label>City</label>
+                            <input type="text" id="city" placeholder="Mumbai">
+                        </div>
+                        <div>
+                            <label>Area</label>
+                            <input type="text" id="area" placeholder="Andheri">
+                        </div>
+                    </div>
+
+                    <div class="row gps-row">
+                        <div>
+                            <label>Latitude</label>
+                            <input type="text" id="lat" placeholder="Latitude" readonly>
+                        </div>
+                        <div>
+                            <label>Longitude</label>
+                            <input type="text" id="lng" placeholder="Longitude" readonly>
+                        </div>
+                        <button type="button" id="getLocationBtn" class="gps-btn">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </button>
+                    </div>
+
+                    <label>Blood Pressure</label>
+                    <input type="text" id="bp" value="120/80">
+
+                    <label>Last Donation Date</label>
+                    <input type="date" id="lastDonation">
+
+                    <div class="toggle-row">
+                        <span>Available for donation</span>
+                        <label class="switch">
+                            <input type="checkbox" id="available" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn-primary">
+                        <i class="fa-regular fa-heart"></i> Register Donor
+                    </button>
+
+                </form>
+            </div>
+
+            <!-- DONOR LIST -->
+            <div class="card donor-list-card">
+                <h3>Registered Donors (<span id="donorCount">0</span>)</h3>
+                <div id="donorList" class="donor-list"></div>
+            </div>
+
+        </div>
+
+    </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

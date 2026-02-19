@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blood Splatter - Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+        <div>
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-droplet"></i>
+                </div>
+                <div>
+                    <h2>Blood Splatter</h2>
+                    <p>Health Tech System</p>
+                </div>
+            </div>
+
+            <nav class="nav-links">
+                <a href="index.html" class="nav-item">Dashboard</a>
+<a href="donor.html" class="nav-item">Donor Registration</a>
+<a href="emergency.html" class="nav-item">Emergency Search</a>
+<a href="analysis.html" class="nav-item">Blood Analysis</a>
+<a href="reports.html" class="nav-item">Reports</a>
+<a href="checklist.html" class="nav-item">Checklist</a>
+
+            </nav>
+        </div>
+
+        <div class="sidebar-footer">
+            <p>Powered by</p>
+            <span>Blood Splatter v1.0</span>
+        </div>
+    </aside>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="main-content">
+
+        <!-- HEADER -->
+        <div class="header">
+            <h1>Welcome to <span>Blood Splatter</span></h1>
+            <p>Real-time blood donor management dashboard</p>
+        </div>
+
+        <!-- ================= STATISTICS CARDS ================= -->
+        <div class="stats-grid">
+
+            <div class="card stat-card">
+                <div class="card-top">
+                    <span>Total Donors</span>
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <h2 id="totalDonors">0</h2>
+                <small>All registered donors</small>
+            </div>
+
+            <div class="card stat-card">
+                <div class="card-top">
+                    <span>Available</span>
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <h2 id="availableDonors">0</h2>
+                <small>Ready for donation</small>
+            </div>
+
+            <div class="card stat-card">
+                <div class="card-top">
+                    <span>Eligible</span>
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+                <h2 id="eligibleDonors">0</h2>
+                <small>Age & BP qualified</small>
+            </div>
+
+            <div class="card stat-card">
+                <div class="card-top">
+                    <span>High Priority</span>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h2 id="highPriority">0</h2>
+                <small>O- donors</small>
+            </div>
+
+        </div>
+
+        <!-- ================= BLOOD GROUP DISTRIBUTION ================= -->
+
+        <div class="card">
+            <h3 style="margin-bottom:20px;">Blood Group Distribution</h3>
+
+            <div class="blood-grid">
+
+                <div class="blood-box">
+                    <h4>A+</h4>
+                    <span id="A+">0 donors</span>
+                </div>
+
+                <div class="blood-box">
+                    <h4>A-</h4>
+                    <span id="A-">0 donors</span>
+                </div>
+
+                <div class="blood-box">
+                    <h4>B+</h4>
+                    <span id="B+">0 donors</span>
+                </div>
+
+                <div class="blood-box">
+                    <h4>B-</h4>
+                    <span id="B-">0 donors</span>
+                </div>
+
+                <div class="blood-box">
+                    <h4>AB+</h4>
+                    <span id="AB+">0 donors</span>
+                </div>
+
+                <div class="blood-box">
+                    <h4>AB-</h4>
+                    <span id="AB-">0 donors</span>
+                </div>
+
+                <div class="blood-box">
+                    <h4>O+</h4>
+                    <span id="O+">0 donors</span>
+                </div>
+
+                <div class="blood-box">
+                    <h4>O-</h4>
+                    <span id="O-">0 donors</span>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ================= QUICK ACTION CARDS ================= -->
+
+        <div class="action-grid">
+
+            <div class="card action-card">
+                <i class="fa-regular fa-heart"></i>
+                <h4>Register Donor</h4>
+                <p>Add new blood donors into system</p>
+                <a href="donor.html">Open →</a>
+            </div>
+
+            <div class="card action-card">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <h4>Emergency Search</h4>
+                <p>Find nearest available donors</p>
+                <a href="emergency.html">Open →</a>
+            </div>
+
+            <div class="card action-card">
+                <i class="fa-solid fa-wave-square"></i>
+                <h4>Blood Analysis</h4>
+                <p>Health & eligibility scan</p>
+                <a href="analysis.html">Open →</a>
+            </div>
+
+            <div class="card action-card">
+                <i class="fa-solid fa-chart-column"></i>
+                <h4>Reports</h4>
+                <p>Visual analytics & statistics</p>
+                <a href="reports.html">Open →</a>
+            </div>
+
+        </div>
+
+    </main>
+</div>
+
+
+
+
+<script src="app.js"></script>
+</body>
+</html>
